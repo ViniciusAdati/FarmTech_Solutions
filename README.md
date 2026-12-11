@@ -12,7 +12,7 @@ Após o processo de extração e limpeza robusta com a biblioteca Pandas, a apli
 
 **Tecnologias:** Python · Pandas · scikit-learn · Streamlit · Oracle Cloud · python-dotenv
 
-**Fase anterior (IoT com ESP32):** [FarmTech-IoT-Irrigation](https://github.com/ViniciusAdati/FarmTech-IoT-Irrigation)
+**Fase anterior (IoT com ESP32):** [farmtech-iot-irrigation-esp32](https://github.com/ViniciusAdati/farmtech-iot-irrigation-esp32)
 ---
 
 ## 📁 Estrutura de pastas
